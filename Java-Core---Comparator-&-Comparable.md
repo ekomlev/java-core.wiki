@@ -21,8 +21,7 @@ Classic approach:
 
 or the same:
 ```java
-//...
-       return this.area - anotherHouse.area; // will return 0 if areas equal, -1 if this.area is less than anotherHouse.area
+      return this.area - anotherHouse.area; // will return 0 if areas equal, -1 if this.area is less than anotherHouse.area
 ```
 
 
