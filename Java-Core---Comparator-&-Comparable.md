@@ -1,3 +1,7 @@
+`Colections.sort()` can sort List<Strings> or List<Integer> **but not complex objects**
+
+In order to sort complex objects using `Colections.sort()` (or `Arrays.sort()`) we need to implement `Comparable<>` interface.
+
 Classic approach:
 
 ```java
@@ -67,3 +71,4 @@ We can use method `Integer.compare()`
     }
   }
 ```
+
