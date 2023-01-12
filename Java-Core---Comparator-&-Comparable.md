@@ -72,3 +72,8 @@ We can use method `Integer.compare()`
   }
 ```
 
+### Collections
+
+**ArrayList** is a sequential list. So, insertion and retrieval order is the same. If you add elements during retrieval, the order will not remain the same (during the time of retrieval by one thread another thread intervenes to add a new element . then the order doesn't remain sam)
+
+**TreeSet**. The elements are ordered using their natural ordering, or by a Comparator provided at set creation time, depending on which constructor is used.
